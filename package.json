@@ -1,0 +1,14 @@
+{
+  "name": "practice11-itko",
+  "version": "1.0.0",
+  "description": "Practice 11 - Deploying a Node.js application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Isaiah-Taji (ITKO)",
+  "license": "ISC"
+}
